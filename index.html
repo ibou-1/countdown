@@ -9,9 +9,14 @@
     <meta property="og:title" content="العد التنازلي للامتحانات المغرب 2026/2027">
     <meta property="og:description" content="تابع الوقت المتبقي قبل امتحاناتك المدرسية بالمغرب">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ibou-1.github.io/countdown/">
+    <meta property="og:locale" content="ar_MA">
+    <link rel="canonical" href="https://ibou-1.github.io/countdown/">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
+    <meta name="theme-color" content="#3498db">
     <title>العد التنازلي للامتحانات المغرب 2026/2027 | مؤقت الامتحانات المدرسية</title>
 
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="e5b57775-1dd7-416f-b4fd-32bf4defef44"></script>
+    <script defer src="https://my-track-eight.vercel.app/script.js" data-website-id="d02ca775-40d6-4f32-87d7-747a054d441f"></script>
     
 
     <script type="application/ld+json">
@@ -20,7 +25,7 @@
         "@context": "https://schema.org",
         "@type": "Event",
         "name": "امتحان السادس الابتدائي 2026/2027",
-        "startDate": "2027-01-18T08:00:00+01:00",
+        "startDate": "2027-01-18T08:00:00+00:00",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
@@ -32,13 +37,13 @@
             "addressRegion": "المغرب"
           }
         },
-        "description": "العد التنازلي والموقت المتبقي لامتحان نيل شهادة الدروس الابتدائية بالمغرب."
+        "description": "العد التنازلي والوقت المتبقي لامتحان نيل شهادة الدروس الابتدائية بالمغرب."
       },
       {
         "@context": "https://schema.org",
         "@type": "Event",
         "name": "امتحان السنة الثالثة إعدادي 2026/2027",
-        "startDate": "2027-01-18T08:00:00+01:00",
+        "startDate": "2027-01-18T08:00:00+00:00",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
@@ -50,13 +55,13 @@
             "addressRegion": "المغرب"
           }
         },
-        "description": "العد التنازلي والموقت المتبقي للامتحان الكتابي الموحد لنيل شهادة السلك الإعدادي بالمغرب."
+        "description": "العد التنازلي والوقت المتبقي للامتحان الكتابي الموحد لنيل شهادة السلك الإعدادي بالمغرب."
       },
       {
         "@context": "https://schema.org",
         "@type": "Event",
         "name": "الامتحان الجهوي للسنة الأولى بكالوريا 2026/2027",
-        "startDate": "2027-05-28T08:00:00+01:00",
+        "startDate": "2027-05-28T08:00:00+00:00",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
@@ -74,7 +79,7 @@
         "@context": "https://schema.org",
         "@type": "Event",
         "name": "الامتحان الوطني للسنة الثانية بكالوريا 2026/2027",
-        "startDate": "2027-06-01T08:00:00+01:00",
+        "startDate": "2027-06-01T08:00:00+00:00",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
         "location": {
@@ -163,6 +168,7 @@
         .time-value {
             font-size: 32px;
             font-weight: 700;
+            font-variant-numeric: tabular-nums;
             color: #3498db;
             display: block;
         }
@@ -189,6 +195,65 @@
             font-size: 14px;
         }
         
+        .donate {
+            background: linear-gradient(135deg, #ffffff 0%, #eef6fc 100%);
+            border: 1px solid #dbe9f5;
+            border-radius: 16px;
+            padding: 32px 24px;
+            box-shadow: 0 4px 16px rgba(52,152,219,0.12);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .donate-icon {
+            font-size: 36px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .donate h2 {
+            font-size: 22px;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .donate p {
+            font-size: 15px;
+            color: #7f8c8d;
+            margin-bottom: 24px;
+        }
+
+        .donate-buttons {
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .donate-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-width: 150px;
+            padding: 12px 28px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .donate-btn.paypal { background: linear-gradient(135deg, #0070ba, #003087); }
+        .donate-btn.kofi { background: linear-gradient(135deg, #ff5e5b, #e0403d); }
+        .donate-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+        }
+
         @media (max-width: 768px) {
             h1 {
                 font-size: 24px;
@@ -258,6 +323,16 @@
                 <div id="timer-4" class="countdown"></div>
             </article>
         </main>
+
+        <section class="donate">
+            <span class="donate-icon">💙</span>
+            <h2>ادعم الموقع</h2>
+            <p>إذا أعجبك الموقع، يمكنك دعم استمراره بتبرع بسيط</p>
+            <div class="donate-buttons">
+                <a class="donate-btn paypal" data-umami-event="donate-click" data-umami-event-provider="paypal" href="https://paypal.me/cleilyas" target="_blank" rel="noopener noreferrer">💳 PayPal</a>
+                <a class="donate-btn kofi" data-umami-event="donate-click" data-umami-event-provider="kofi" href="https://ko-fi.com/ibou1" target="_blank" rel="noopener noreferrer">☕ Ko-fi</a>
+            </div>
+        </section>
         
         <footer>
             <p>سدد الله خطاكم ووفقكم لما فيه الخير والنجاح</p>
@@ -266,15 +341,15 @@
     
     <script>
         const examDates = [
-            { id: 1, date: '2027-01-18 08:00:00', name: 'Examen 6ème Primaire' },
-            { id: 2, date: '2027-01-18 08:00:00', name: 'Examen 3ème Secondaire' },
-            { id: 3, date: '2027-05-28 08:00:00', name: 'Régional 1ère Bac' },
-            { id: 4, date: '2027-06-01 08:00:00', name: 'National 2ème Bac' }
+            { id: 1, date: '2027-01-18T08:00:00+00:00', name: 'Examen 6ème Primaire' },
+            { id: 2, date: '2027-01-18T08:00:00+00:00', name: 'Examen 3ème Secondaire' },
+            { id: 3, date: '2027-05-28T08:00:00+00:00', name: 'Régional 1ère Bac' },
+            { id: 4, date: '2027-06-01T08:00:00+00:00', name: 'National 2ème Bac' }
         ];
         
         function formatDate(dateString) {
             const date = new Date(dateString);
-            const options = { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' };
+            const options = { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' };
             return date.toLocaleDateString('ar-MA', options);
         }
         
@@ -287,7 +362,8 @@
             
             if (difference < 0) {
                 timerElement.style.display = "flex"
-                timerElement.innerHTML = '<div class="expired">لقد بدأ الإمتحان !</div>';
+                const ended = difference < -7 * 24 * 60 * 60 * 1000;
+                timerElement.innerHTML = '<div class="expired">' + (ended ? 'انتهى الامتحان، بالتوفيق في النتائج' : 'لقد بدأ الامتحان !') + '</div>';
                 return false;
             }
             
@@ -330,6 +406,18 @@
             });
         }
         
+                // Track donate section view (once)
+        const donateSection = document.querySelector('.donate');
+        if (donateSection && 'IntersectionObserver' in window) {
+            const donateObserver = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    if (window.umami) umami.track('donate-view');
+                    donateObserver.disconnect();
+                }
+            }, { threshold: 0.6 });
+            donateObserver.observe(donateSection);
+        }
+
         // Initial update
         updateAllTimers();
         
